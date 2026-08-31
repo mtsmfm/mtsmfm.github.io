@@ -5,16 +5,58 @@
   <id>http://mtsmfm.github.io/</id>
   <link href="http://mtsmfm.github.io/"/>
   <link href="http://mtsmfm.github.io/feed.xml" rel="self"/>
-  <updated>2026-07-31T11:00:00+00:00</updated>
+  <updated>2026-08-31T08:00:00+00:00</updated>
   <author>
     <name>mtsmfm</name>
   </author>
+  <entry>
+    <title>猫ががん(リンパ腫)になった</title>
+    <link rel="alternate" href="http://mtsmfm.github.io/2026/08/31/cat.html"/>
+    <id>http://mtsmfm.github.io/2026/08/31/cat.html</id>
+    <published>2026-08-31T08:00:00+00:00</published>
+    <updated>2026-08-31T08:17:25+00:00</updated>
+    <author>
+      <name>mtsmfm</name>
+    </author>
+    <content type="html">&lt;p&gt;何かしら書き出すことで自分の気持ちの安定を図るのと、不安からインターネットで調べて様々な情報を得られたのが非常にありがたかったので、自分も少しでも一事例を共有して、他の飼い主の参考になればと思っています。
+詳細なところについては獣医さんからの説明を自分の理解をもとに書いているので、誤りを含む可能性があります。&lt;/p&gt;
+
+&lt;p&gt;5月頃から吐くなど体調を崩しては少し元気になってを繰り返していました。
+もともと吐くことは月に何回かあり、週に複数回あるときには診察を受け、吐き気止めなどを処方されてはまた元気になるというのを年に1回ほどやっていましたが、今回はなにか様子がおかしいように感じました。&lt;/p&gt;
+
+&lt;p&gt;5月時点のエコー検査では見つからなかったのですが、7月に再度行った時に腸の腫れが見つかりました。
+まずは細胞診という、針で細胞を採取し、緊急性の高い高悪性度リンパ腫かどうかの判断を行いました。
+悪性度の高い場合は早急に対応しなければ、早ければ2週間ほどで死んでしまうこともあるそうで、まずはそうではなさそうだ、ということがわかりました。&lt;/p&gt;
+
+&lt;p&gt;細胞診だけでは胃腸炎か、低悪性度のリンパ腫かはわかりません。その後体調があまり上向いてきていないようだったので、内視鏡検査を行いました。
+人間と違い猫は全身麻酔をしての検査で、健康でも0.1%程度の死亡率があるとのことでした。&lt;/p&gt;
+
+&lt;p&gt;無事内視鏡検査が終わり、検査結果を待つまでの間ステロイドを使っていました。
+長期間使うと骨が弱くなるなどの影響があるとのことですが、効き目は非常によく、数カ月前のような元気な姿を取り戻していました。&lt;/p&gt;
+
+&lt;p&gt;そして、つい2日前に結果が来て、低悪性度のリンパ腫、がんであることがわかりました。
+生存期間中央値は2から3年ほどとのことです。悲しさはある一方で、今まで原因がはっきりしない状態だったので、ようやく治療に向けて前に進めると感じています。
+抗がん剤も無事投薬用ちゅーるで食べてくれて、ひとまずは一安心です。&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="/images/2026/08/31/cat.jpg" alt="かぐや" /&gt;&lt;/p&gt;
+
+&lt;p&gt;ちょうど無職になるタイミングと重なったため、通院など面倒を見やすいのは幸いでした。&lt;/p&gt;
+
+&lt;p&gt;有職だとしても気がかりですが、無職だとなおのこと意識せざるを得ないのは医療費です。
+がんの治療、しかもペットだと全額自己負担なのでとんでもない料金になるのではないかというのが正直不安でした。&lt;/p&gt;
+
+&lt;p&gt;ただ、結論から言うと、数百、数千万と命を天秤にかけさせられるなんてことはないようでした。
+小悪性度だと月に2万程度、抗がん剤が700円を隔日からだんだん減らせたら減らす、数千円の血液などの検査を週一回くらいから、安定してたら減らす、くらいになるとのこと。&lt;/p&gt;
+
+&lt;p&gt;まずは中央値を超えることを目指して、思いっきりかわいがっていきたいと思っています。&lt;/p&gt;
+</content>
+  </entry>
   <entry>
     <title>Autify を退職しました</title>
     <link rel="alternate" href="http://mtsmfm.github.io/2026/07/31/goodbye-autify.html"/>
     <id>http://mtsmfm.github.io/2026/07/31/goodbye-autify.html</id>
     <published>2026-07-31T11:00:00+00:00</published>
-    <updated>2026-08-01T07:40:18+00:00</updated>
+    <updated>2026-08-31T08:17:25+00:00</updated>
     <author>
       <name>mtsmfm</name>
     </author>
@@ -55,7 +97,7 @@ AI によるコーディングエージェントの進化は著しいですが�
     <link rel="alternate" href="http://mtsmfm.github.io/2022/08/01/hello-autify.html"/>
     <id>http://mtsmfm.github.io/2022/08/01/hello-autify.html</id>
     <published>2022-08-01T13:00:00+00:00</published>
-    <updated>2026-08-01T07:40:18+00:00</updated>
+    <updated>2026-08-31T08:17:25+00:00</updated>
     <author>
       <name>mtsmfm</name>
     </author>
@@ -101,7 +143,7 @@ E2E テストはうまく動く分には書いたテスト量あたりの価値�
     <link rel="alternate" href="http://mtsmfm.github.io/2018/07/07/doukaku-e25.html"/>
     <id>http://mtsmfm.github.io/2018/07/07/doukaku-e25.html</id>
     <published>2018-07-07T07:00:00+00:00</published>
-    <updated>2026-08-01T07:40:18+00:00</updated>
+    <updated>2026-08-31T08:17:25+00:00</updated>
     <author>
       <name>mtsmfm</name>
     </author>
@@ -187,7 +229,7 @@ E2E テストはうまく動く分には書いたテスト量あたりの価値�
     <link rel="alternate" href="http://mtsmfm.github.io/2018/02/03/doukaku-e21.html"/>
     <id>http://mtsmfm.github.io/2018/02/03/doukaku-e21.html</id>
     <published>2018-02-03T07:00:00+00:00</published>
-    <updated>2026-08-01T07:40:18+00:00</updated>
+    <updated>2026-08-31T08:17:25+00:00</updated>
     <author>
       <name>mtsmfm</name>
     </author>
@@ -296,7 +338,7 @@ E2E テストはうまく動く分には書いたテスト量あたりの価値�
     <link rel="alternate" href="http://mtsmfm.github.io/2017/11/04/doukaku-e19.html"/>
     <id>http://mtsmfm.github.io/2017/11/04/doukaku-e19.html</id>
     <published>2017-11-04T07:00:00+00:00</published>
-    <updated>2026-08-01T07:40:18+00:00</updated>
+    <updated>2026-08-31T08:17:25+00:00</updated>
     <author>
       <name>mtsmfm</name>
     </author>
@@ -367,55 +409,5 @@ oooxo
 /*22*/ test("ooxxoooooxox,ooxxoxxxxxox", "1,1,2,2,5,7,7,9,9,10,11,12,3,3,4,4,5,6,6,8,8,10,11,12|3,3,4,4,5,7,7,9,9,10,11,12,1,1,2,2,5,6,6,8,8,10,11,12");
 /*23*/ test("xoxoxxooxoxx,ooxoxoxooxxo", "2,3,4,5,6,6,7,7,8,11,12,12,1,1,2,3,4,5,8,9,9,10,10,11|2,3,4,5,6,8,9,9,10,11,12,12,1,1,2,3,4,5,6,7,7,8,10,11");
 /*24*/ test("oooooooooooo,xxxxxxxxxxxx", "1,1,3,3,5,5,7,7,9,9,11,11,2,2,4,4,6,6,8,8,10,10,12,12");&lt;/textarea&gt;</content>
-  </entry>
-  <entry>
-    <title>RubyKaigi 2017 で Language Serverの話をします</title>
-    <link rel="alternate" href="http://mtsmfm.github.io/2017/09/15/rubykaigi.html"/>
-    <id>http://mtsmfm.github.io/2017/09/15/rubykaigi.html</id>
-    <published>2017-09-14T16:00:00+00:00</published>
-    <updated>2026-08-01T07:40:18+00:00</updated>
-    <author>
-      <name>mtsmfm</name>
-    </author>
-    <content type="html">&lt;p&gt;RubyKaigi 2017 で Language Server の話をします。
-&lt;a href="http://rubykaigi.org/2017/presentations/mtsmfm.html"&gt;http://rubykaigi.org/2017/presentations/mtsmfm.html&lt;/a&gt;&lt;/p&gt;
-
-&lt;p&gt;この発表を通じて、Language Server というもの、その考え方を知ってもらい、
-「あのエディタならこの便利プラグインがあるがこのエディタにはない」という状況が発生しないようにすることで、開発者が Ruby をさらにキメやすくなるといいなぁと思っています。
-また、Ruby の静的解析について僕自身手探りな状態なので、情報交換ができれば嬉しいです。&lt;/p&gt;
-
-&lt;p&gt;Language Server とは、補完や定義ジャンプ、シンタックスエラーの検出といった、エディタに向けた便利機能を提供してくれるサーバです。
-具体的にどのようにエディタとやり取りするかは &lt;a href="https://github.com/Microsoft/language-server-protocol"&gt;Language Server Protocol&lt;/a&gt; に定義されています。&lt;/p&gt;
-
-&lt;p&gt;Ruby におけるエディタの補完は基本的にバッファから単語を出してくるだけだと思うのですが、これがもっと便利になったらいいなぁと思い、
-&lt;a href="https://github.com/mtsmfm/language_server-ruby"&gt;language_server という gem&lt;/a&gt; を作っています。
-現状、 language_server gem では、 &lt;code&gt;ruby -wc&lt;/code&gt; によるシンタックスエラーおよび警告の検出、 rcodetools による動的情報を利用した補完、
-そして (まだ完璧ではないですが) 自前実装による定数の補完と定義ジャンプができます。&lt;/p&gt;
-
-&lt;p&gt;また、プロトコル部分は &lt;a href="https://github.com/mtsmfm/language_server-protocol-ruby"&gt;language_server-protocol&lt;/a&gt; として切り出したので、
-簡単に Ruby で Language Server を書き始めることができます。&lt;/p&gt;
-
-&lt;p&gt;このセッションでは、大きく 3 つの内容を話す予定です。&lt;/p&gt;
-
-&lt;ol&gt;
-&lt;li&gt;Language Server とは何か&lt;/li&gt;
-&lt;li&gt;Ruby で Language Server はどう作ればいいか&lt;/li&gt;
-&lt;li&gt;language_server gem の紹介&lt;/li&gt;
-&lt;/ol&gt;
-
-&lt;p&gt;登場するキーワードとしては、以下のようなものが出てきます。一応発表内でも簡単に説明する予定です。&lt;/p&gt;
-
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://github.com/Microsoft/language-server-protocol"&gt;Language Server Protocol&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="http://www.jsonrpc.org/specification"&gt;JSON RPC&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://docs.ruby-lang.org/ja/2.4.0/library/ripper.html"&gt;Ripper&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;p&gt;Language Server とは結局のところ LSP さえ喋れれば裏側は自由なハブのようなものなので、 (LSP の語彙力の範疇であれば) Rubocop など他のツールを動かすこともできます。
-&lt;a href="http://magazine.rubyist.net/?preRubyKaigi2017-01"&gt;RubyKaigi 2017 タイムテーブル徹底解説&lt;/a&gt; にあるように、型や静的解析についての発表がいくつもあるので、
-これらの話を聞いて組み込んでいけたら便利そうです。&lt;/p&gt;
-
-&lt;p&gt;それでは広島で。&lt;/p&gt;
-</content>
   </entry>
 </feed>
