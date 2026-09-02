@@ -14,7 +14,7 @@
     <link rel="alternate" href="http://mtsmfm.github.io/2026/09/02/retro.html"/>
     <id>http://mtsmfm.github.io/2026/09/02/retro.html</id>
     <published>2026-09-02T12:00:00+00:00</published>
-    <updated>2026-09-02T14:31:20+00:00</updated>
+    <updated>2026-09-02T16:00:48+00:00</updated>
     <author>
       <name>mtsmfm</name>
     </author>
@@ -120,7 +120,7 @@
 
 &lt;p&gt;&lt;a href="https://github.com/Aratako/Irodori-TTS"&gt;Irodori-TTS&lt;/a&gt;がすごく自然な読み上げをしてくれるので、技術的によくわからないところを台本化し、ポッドキャスト風やゆっくり解説風に仕立てて読み上げさせるのが (本当に頭に入っているかはさておき) なかなかおもしろいです。&lt;/p&gt;
 
-&lt;p&gt;観光案内みたいなのを事前にシュッと作ってガイドさせるのもいいですね。どこまで正しい情報かわからないというのが難点ではありますが。その辺はレビューして裏付けさせるように指示すればいいんでしょうか。&lt;/p&gt;
+&lt;p&gt;観光案内みたいなのを事前にシュッと作ってガイドさせるのもいいですね。どこまで正しい情報かわからないというのが難点ではありますが。その辺はコードと同じようにレビューして裏付けさせるように指示すればいいんでしょうかね。&lt;/p&gt;
 
 &lt;p&gt;&lt;iframe
   src="https://www.youtube-nocookie.com/embed/BcBtizXPnls"
@@ -129,7 +129,9 @@
   allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
   allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;
 
-&lt;p&gt;Irodori-TTS は数字や固有名詞の読み上げが苦手なようなので、｢ひゃくごじゅう｣とか｢きよすみ庭園｣って言わせたほうがよさそうです。&lt;/p&gt;
+&lt;p&gt;ちなみにこの台本はすべて Fable が作りました。最後に｢ゆっくりしていってね｣で締めるのはなんか違うような&amp;hellip;。&lt;/p&gt;
+
+&lt;p&gt;Irodori-TTS は数字や固有名詞の読み上げが苦手なようなので、｢ひゃくごじゅう｣とか｢きよすみ庭園｣って指示したほうがよさそうです。&lt;/p&gt;
 
 &lt;h3&gt;失敗、その他&lt;/h3&gt;
 
@@ -150,7 +152,7 @@ AI の進化の速度を鑑みると、来年か再来年あたりにはいけ�
 
 &lt;p&gt;AI に権限を与えれば与えるほどより広い範囲で自走してもらえますが、やはりどうしてもミスは起きます。リポジトリに書き込み権限を与えて CI が通るまでやらせる、デプロイさせる、とかは便利な一方、うっかりそのトークンをコミットか何かで漏らしそうなので、Public より Private リポジトリでのほうが気は楽ですね。原理的には Private リポジトリのトークンを Public な場所に書き込んでしまう可能性は否定できないですが、例えばログかなにかに秘匿情報が書き込まれてしまうスクリプトを実行して、.gitignore 忘れでまとめて add して push してしまった、みたいなのが一番起こる確率が高いのかなぁと感じています。&lt;/p&gt;
 
-&lt;p&gt;私は&lt;a href="https://github.com/mtsmfm/devimage"&gt;コンテナ内で簡易的にネットワーク制限をかける&lt;/a&gt;程度はやっていますが、Proxy がトークンを注入するようにして AI には見えないようにするとか、足回りをいい感じにするノウハウについて気になっている昨今です。&lt;/p&gt;
+&lt;p&gt;私は&lt;a href="https://github.com/mtsmfm/devimage"&gt;コンテナ内で簡易的にネットワーク制限をかける&lt;/a&gt;程度はやっていますが、Proxy がトークンを注入するようにして AI には見えないようにするとか、足回りをいい感じにするノウハウについて気になっている昨今です。各個人、各社で持っているインフラ、予算、契約済みサービス、ルールなどいろいろ違うと思うので、具体的に何を使ってどういう場所に閉じ込めてどう AI に仕事させているかを聞いてまわりたいですね。&lt;/p&gt;
 </content>
   </entry>
   <entry>
@@ -158,7 +160,7 @@ AI の進化の速度を鑑みると、来年か再来年あたりにはいけ�
     <link rel="alternate" href="http://mtsmfm.github.io/2026/08/31/cat.html"/>
     <id>http://mtsmfm.github.io/2026/08/31/cat.html</id>
     <published>2026-08-31T08:00:00+00:00</published>
-    <updated>2026-09-02T14:31:20+00:00</updated>
+    <updated>2026-09-02T16:00:48+00:00</updated>
     <author>
       <name>mtsmfm</name>
     </author>
@@ -200,7 +202,7 @@ AI の進化の速度を鑑みると、来年か再来年あたりにはいけ�
     <link rel="alternate" href="http://mtsmfm.github.io/2026/07/31/goodbye-autify.html"/>
     <id>http://mtsmfm.github.io/2026/07/31/goodbye-autify.html</id>
     <published>2026-07-31T11:00:00+00:00</published>
-    <updated>2026-09-02T14:31:20+00:00</updated>
+    <updated>2026-09-02T16:00:48+00:00</updated>
     <author>
       <name>mtsmfm</name>
     </author>
@@ -241,7 +243,7 @@ AI によるコーディングエージェントの進化は著しいですが�
     <link rel="alternate" href="http://mtsmfm.github.io/2022/08/01/hello-autify.html"/>
     <id>http://mtsmfm.github.io/2022/08/01/hello-autify.html</id>
     <published>2022-08-01T13:00:00+00:00</published>
-    <updated>2026-09-02T14:31:20+00:00</updated>
+    <updated>2026-09-02T16:00:48+00:00</updated>
     <author>
       <name>mtsmfm</name>
     </author>
@@ -287,7 +289,7 @@ E2E テストはうまく動く分には書いたテスト量あたりの価値�
     <link rel="alternate" href="http://mtsmfm.github.io/2018/07/07/doukaku-e25.html"/>
     <id>http://mtsmfm.github.io/2018/07/07/doukaku-e25.html</id>
     <published>2018-07-07T07:00:00+00:00</published>
-    <updated>2026-09-02T14:31:20+00:00</updated>
+    <updated>2026-09-02T16:00:48+00:00</updated>
     <author>
       <name>mtsmfm</name>
     </author>
@@ -373,7 +375,7 @@ E2E テストはうまく動く分には書いたテスト量あたりの価値�
     <link rel="alternate" href="http://mtsmfm.github.io/2018/02/03/doukaku-e21.html"/>
     <id>http://mtsmfm.github.io/2018/02/03/doukaku-e21.html</id>
     <published>2018-02-03T07:00:00+00:00</published>
-    <updated>2026-09-02T14:31:20+00:00</updated>
+    <updated>2026-09-02T16:00:48+00:00</updated>
     <author>
       <name>mtsmfm</name>
     </author>
