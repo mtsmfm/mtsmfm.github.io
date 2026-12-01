@@ -55,6 +55,36 @@ article img
   max-width: 100%
   height: auto
 
+// A post's title is an h2 (layouts/post.html.slim, index.html.slim), so the
+// h2s from `##` in the body (and in the index's summaries) are made smaller
+// than it.
+section.post > h2:not(:first-child),
+article > h2:not(:first-child)
+  margin-top: 1.8em
+  margin-bottom: 0.6em
+  padding-bottom: 0.2em
+  border-bottom: 1px solid #ddd
+  font-size: 30px
+  font-weight: 600
+
+section.post > h3,
+article > h3
+  margin-top: 1.5em
+  font-size: 24px
+  font-weight: 600
+
+section.post figure
+  margin: 1.5em 0
+  img
+    display: block
+    margin: 0 auto
+    border: 1px solid #ddd
+  figcaption
+    margin-top: 0.5em
+    color: #777
+    font-size: 0.85em
+    text-align: center
+
 .highlight
   overflow-x: auto
   table
