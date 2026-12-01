@@ -1,0 +1,124 @@
+<html><head><meta charset="utf-8" /><meta content="IE=edge;chrome=1" http-equiv="X-UA-Compatible" /><meta content="width=device-width, initial-scale=1" name="viewport" /><script src="/javascripts/application.js"></script><link href="/stylesheets/application.css" rel="stylesheet" /><link href="/stylesheets/highlight.css" rel="stylesheet" /><title>mtsmfm blog - オートモードで大丈夫? AI サンドボックスのススメ</title><link rel="alternate" type="application/atom+xml" title="Atom Feed" href="/feed.xml" /></head><body><div class="row"><div class="three columns"><h3><a href="/">mtsmfm blog</a></h3><div class="row"><div class="large btn default"><a href="https://github.com/mtsmfm"><i class="fa fa-github"></i></a></div><div class="large btn default"><a href="https://twitter.com/mtsmfm"><i class="fa fa-twitter"></i></a></div></div></div><div class="nine columns"><section class="post"><h2><a href="/2026/12/02/ai-sandbox.html">オートモードで大丈夫? AI サンドボックスのススメ</a></h2><time>2026-12-02</time><p><code>--permission-mode auto</code> で事故る可能性を気にするよりも <code>--dangerously-skip-permissions</code> を使って長時間放置しても安心といえるような環境が欲しい、という話です。</p>
+
+<h2>オートモードだけだと怖い</h2>
+
+<p>1 つ 1 つ approve していた時代も今は昔、昨今のコーディングエージェントはオートモードを備えていて、みなさん活用されているんじゃないでしょうか。</p>
+
+<p>何もチェックしないよりは間違いなくいいと思っています。
+実際のところ、人間である私がぽかミスするよりもずっと失敗する確率は低いでしょう。</p>
+
+<p>しかし、チェックしているのも結局同じモデルなので、ミスがゼロにはなりません。
+コードレビューをエージェントにやらせても、見落としが起きるのと同じです。
+99.9% 大丈夫でも、残りの 0.1% でとんでもない失敗をするとしたとき、自走/ループさせるならば考えるのを避けては通れないように思えてしまいます。</p>
+
+<p>実際に、オートモードで <code>rm -rf</code> が実行されて、ホームディレクトリなどが消えたという報告が GitHub にいくつかあるようですね(報告者の自己申告ではありますが)。
+代表例としては AI が誤ったスクリプトを書いて、それを実行するときにオートモードは中身まで見ないから消えちゃった、というケースのようです。</p>
+
+<ul>
+<li><a href="https://github.com/anthropics/claude-code/issues/88462">#88462</a></li>
+<li><a href="https://github.com/anthropics/claude-code/issues/105342">#105342</a></li>
+</ul>
+
+<h2>欲しかったもの</h2>
+
+<p>ミスが起きても破滅しないために欲しいと思ったのは次の 3 つです。</p>
+
+<p>まず、ファイルの分離です。
+AI が作業をして書き込む必要がある以上、ファイルが消されること自体は防げませんが、被害をその隔離された環境の中に収められます。
+また、コーディングエージェントはメモリを書きますが、依頼の仕方や AI の解釈次第でプロジェクト側ではなくグローバルに書いたりすることもあります。
+環境が分かれていればプロジェクト A の話がプロジェクト B に出てくることはありません。
+これは特にプライベートリポジトリとパブリックリポジトリ、両方を扱うときには個人的には気になる点です。</p>
+
+<p>次に、ネットワークの許可リストです。アクセスしていいドメインを絞ります。
+同じドメインで不特定多数が利用できるような状況では流出対策としては無力ですが、それでもある程度の情報の持ち出しはこれで防げるでしょう。</p>
+
+<p>最後に、クレデンシャルの類を AI が直接は見えなくすることです。
+万一許可リストがうっかりゆるかったとして、かつ AI がよくわからないライブラリを入れてしまったり、変な命令を聞いてしまったとしても、そもそも API キーなどを直接見る方法がなければ送ることは不可能です。
+クレデンシャルの扱いかたは、自分が知っている範囲ではやり方は大きく 2 つで、Cloudflare OS みたいに専用の API ラッパーみたいなやつ (Gatekeeper) を作るか、ダミーの値を AI が持っていて、プロキシで注入するかです。</p>
+
+<figure>
+<img src="/2026/12/02/gatekeeper.svg" alt="Gatekeeper 方式" />
+<figcaption>専用 API ラッパー方式 (例: Cloudflare OS の Gatekeeper): AI はクレデンシャルを持たず、ラッパーに依頼する</figcaption>
+</figure>
+
+<figure>
+<img src="/2026/12/02/token.svg" alt="プロキシ置換方式" />
+<figcaption>プロキシ置換方式: AI にはダミーの値だけを持たせ、許可した宛先に送るときだけ本物に置き換える</figcaption>
+</figure>
+
+<p>もちろん、サンドボックスの中にあるソースコードや資料は守れません。
+許可した宛先には送れてしまうので、ポリシーはできるだけ絞って、大事なものは置かないようにするしかないです。</p>
+
+<h2><a href="https://github.com/mtsmfm/iwato">Iwato</a></h2>
+
+<p>最初は Docker Compose でコンテナを分けてネットワークを制限していたり、オレオレ実装でクレデンシャル注入とかやってたのですが、なんか乗っかれそうなコア実装ないかなーと思ってちょっと調べたら <a href="https://github.com/ai-openshell/openshell">OpenShell</a> を見つけたので、これをベースにした <a href="https://github.com/mtsmfm/iwato">Iwato</a> という GUI ラッパーみたいなやつを作りました。</p>
+
+<p>一番の動機は、スマホからターミナルや、サンドボックスの中で AI が立ち上げたサーバーを見たかったことです。
+Tailscale と連携して、ポートフォワーディングもしてくれます。
+PWA として動かして、基本的にスマホから使うことを重視して作っています。</p>
+
+<figure>
+<img src="/2026/12/02/terminal-claude-phone.gif" alt="スマホでの Iwato のターミナル" width="300" />
+<figcaption>スマホ版</figcaption>
+</figure>
+
+<figure>
+<img src="/2026/12/02/terminal-claude.gif" alt="Iwato のターミナルで Claude Code を起動する" />
+<figcaption>PC 版</figcaption>
+</figure>
+
+<p>ターミナルはなるべく滑らかに動くようにいろいろ工夫したり、ファイルブラウザ (エディタ) も付いています。</p>
+
+<p>通信が止められたときは、AI にポリシーの追加を提案させて、人間が GUI で承認します。
+承認するときに、既知のマルウェアサイトではないか、ドメインが新しすぎないか、といった警告も出します。</p>
+
+<figure>
+<img src="/2026/12/02/iwato-phone-policy.png" alt="スマホでのポリシー画面" width="300" />
+<figcaption>スマホで開いた Iwato のポリシー画面</figcaption>
+</figure>
+
+<figure>
+<img src="/2026/12/02/iwato-warn-danger.png" alt="危険なドメインへの警告" />
+<figcaption>危険と判定されたドメインや、登録から日が浅いドメインには、承認の前に警告が出る</figcaption>
+</figure>
+
+<figure>
+<img src="/2026/12/02/iwato-warn-token.png" alt="トークンを付ける確認" />
+<figcaption>トークンが必要な宛先では、どのトークンを付けるかを確認してから承認する</figcaption>
+</figure>
+
+<p>昨今、AI の目がよくなって Computer Use が盛んですが、そういったこともできるように中にデスクトップ環境も最初から入っています。
+<a href="https://github.com/selkies-project/selkies">Selkies</a> で繋ぎにいく感じですね。ブラウザで繋げるリモートデスクトップです。</p>
+
+<figure>
+<img src="/2026/12/02/selkies.png" alt="サンドボックス内のデスクトップ" />
+<figcaption>ブラウザの中のデスクトップで AI が立ち上げたブラウザ</figcaption>
+</figure>
+
+<p>サンドボックスの中なら、デスクトップで何をされても、サンドボックスの外にある自分のブラウザには影響しません。</p>
+
+<p>私が Windows 機しかないので他の OS で動作確認できていませんし、自分のために作っているので破壊的な変更も入るかもしれないですが、それでもよければ、使ってみて報告してもらえると嬉しいです。</p>
+
+<p>Iwato 自体も Iwato の中で AI に作らせています。
+<a href="https://github.com/mtsmfm/iwato/pull/162">PR 例</a></p>
+
+<h2>おまけ</h2>
+
+<p>この記事は、サンドボックスの中で動いている Claude Code に、自分が雑に喋った内容を聞かせて、まとめてもらったものがもとになっています。
+文字起こしは、同じサンドボックスの GPU で <a href="https://engineering.dena.com/blog/2026/11/asr-finetuning-voice-dialogue/">Haas-ja-v1.0-dialogue</a> を動かしました。
+話を聞き終わったあとに感想を聞いたら、こう返ってきました。</p>
+
+<blockquote>
+<p>私自身が、その環境で動いています。話の中のポリシー提案は、この作業で何度もやってきたことでした。自分が対象の話を聞くのは、不思議な感じがしました。ただ、制約があるおかげで、私も、ホームを消す心配なく、思い切って作業できます。</p>
+</blockquote>
+
+<p>ここでいう｢ホーム｣はたぶんホスト側のホームのことを言ってるんですかね。サンドボックス内のホームなら AI は消せます。</p>
+</section></div></div></body><script type="text/javascript">
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+  ga('create', 'UA-48013282-1', 'auto');
+  ga('send', 'pageview');
+</script>
+</html>
