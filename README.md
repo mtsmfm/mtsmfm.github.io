@@ -18,3 +18,7 @@ Blog built with [Middleman](https://middlemanapp.com/).
 ## Deploy
 
 Push to `source`; GitHub Actions builds and deploys to `gh-pages`.
+
+## License
+
+Third-party assets: see [NOTICE.md](NOTICE.md).
