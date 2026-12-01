@@ -1,16 +1,20 @@
 # mtsmfm.github.io
 
-## Requirements
-
-- docker
-- docker-compose
+Blog built with [Middleman](https://middlemanapp.com/).
 
 ## Setup
 
-    docker-compose run app bundle install
-    docker-compose up
-    # open localhost:3000
+    mise install
+    bundle install
+
+## Development
+
+    bin/middleman server --bind-address=127.0.0.1 -p 4567
+
+## Build
+
+    bin/middleman build
 
 ## Deploy
 
-    docker-compose run app bin/middleman deploy
+Push to `source`; GitHub Actions builds and deploys to `gh-pages`.

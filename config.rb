@@ -18,12 +18,11 @@ end
 
 page '/feed.xml', layout: false
 
-activate :sprockets
-if defined? RailsAssets
-  RailsAssets.load_paths.each do |path|
-    sprockets.append_path path
-  end
-end
+activate :external_pipeline,
+         name: :assets,
+         command: "bundle exec ruby lib/build_assets.rb#{' && sleep 1' if app.server?}",
+         source: '.tmp/dist',
+         latency: 1
 
 configure :build do
   activate :minify_css

@@ -18,3 +18,6 @@
 
 /vendor/bundle
 /.docker-sync/
+
+# Ignore generated assets
+/.tmp
