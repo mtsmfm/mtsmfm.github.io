@@ -5,7 +5,7 @@
   <id>http://mtsmfm.github.io/</id>
   <link href="http://mtsmfm.github.io/"/>
   <link href="http://mtsmfm.github.io/feed.xml" rel="self"/>
-  <updated>2026-09-02T12:00:00+00:00</updated>
+  <updated>2026-09-02T21:00:00+09:00</updated>
   <author>
     <name>mtsmfm</name>
   </author>
@@ -13,8 +13,8 @@
     <title>無職になって1ヶ月が経った</title>
     <link rel="alternate" href="http://mtsmfm.github.io/2026/09/02/retro.html"/>
     <id>http://mtsmfm.github.io/2026/09/02/retro.html</id>
-    <published>2026-09-02T12:00:00+00:00</published>
-    <updated>2026-09-02T16:00:48+00:00</updated>
+    <published>2026-09-02T21:00:00+09:00</published>
+    <updated>2026-12-01T12:00:11+00:00</updated>
     <author>
       <name>mtsmfm</name>
     </author>
@@ -79,7 +79,7 @@
 4
 5
 6
-&lt;/pre&gt;&lt;/td&gt;&lt;td class="rouge-code"&gt;&lt;pre&gt;&lt;span class="nb"&gt;document&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="nx"&gt;modelContext&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="nx"&gt;registerTool&lt;/span&gt;&lt;span class="p"&gt;({&lt;/span&gt;
+&lt;/pre&gt;&lt;/td&gt;&lt;td class="rouge-code"&gt;&lt;pre&gt;&lt;span class="nb"&gt;document&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="nx"&gt;modelContext&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="nf"&gt;registerTool&lt;/span&gt;&lt;span class="p"&gt;({&lt;/span&gt;
   &lt;span class="na"&gt;name&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt; &lt;span class="dl"&gt;"&lt;/span&gt;&lt;span class="s2"&gt;list_notes&lt;/span&gt;&lt;span class="dl"&gt;"&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;
   &lt;span class="na"&gt;description&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt; &lt;span class="dl"&gt;"&lt;/span&gt;&lt;span class="s2"&gt;Returns all notes currently shown on the page.&lt;/span&gt;&lt;span class="dl"&gt;"&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;
   &lt;span class="na"&gt;inputSchema&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt; &lt;span class="p"&gt;{&lt;/span&gt; &lt;span class="na"&gt;type&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt; &lt;span class="dl"&gt;"&lt;/span&gt;&lt;span class="s2"&gt;object&lt;/span&gt;&lt;span class="dl"&gt;"&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt; &lt;span class="na"&gt;properties&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt; &lt;span class="p"&gt;{}&lt;/span&gt; &lt;span class="p"&gt;},&lt;/span&gt;
@@ -159,8 +159,8 @@ AI の進化の速度を鑑みると、来年か再来年あたりにはいけ�
     <title>猫ががん(リンパ腫)になった</title>
     <link rel="alternate" href="http://mtsmfm.github.io/2026/08/31/cat.html"/>
     <id>http://mtsmfm.github.io/2026/08/31/cat.html</id>
-    <published>2026-08-31T08:00:00+00:00</published>
-    <updated>2026-09-02T16:00:48+00:00</updated>
+    <published>2026-08-31T17:00:00+09:00</published>
+    <updated>2026-12-01T12:00:11+00:00</updated>
     <author>
       <name>mtsmfm</name>
     </author>
@@ -201,8 +201,8 @@ AI の進化の速度を鑑みると、来年か再来年あたりにはいけ�
     <title>Autify を退職しました</title>
     <link rel="alternate" href="http://mtsmfm.github.io/2026/07/31/goodbye-autify.html"/>
     <id>http://mtsmfm.github.io/2026/07/31/goodbye-autify.html</id>
-    <published>2026-07-31T11:00:00+00:00</published>
-    <updated>2026-09-02T16:00:48+00:00</updated>
+    <published>2026-07-31T20:00:00+09:00</published>
+    <updated>2026-12-01T12:00:11+00:00</updated>
     <author>
       <name>mtsmfm</name>
     </author>
@@ -242,8 +242,8 @@ AI によるコーディングエージェントの進化は著しいですが�
     <title>Autify に転職しました</title>
     <link rel="alternate" href="http://mtsmfm.github.io/2022/08/01/hello-autify.html"/>
     <id>http://mtsmfm.github.io/2022/08/01/hello-autify.html</id>
-    <published>2022-08-01T13:00:00+00:00</published>
-    <updated>2026-09-02T16:00:48+00:00</updated>
+    <published>2022-08-01T22:00:00+09:00</published>
+    <updated>2026-12-01T12:00:11+00:00</updated>
     <author>
       <name>mtsmfm</name>
     </author>
@@ -288,8 +288,8 @@ E2E テストはうまく動く分には書いたテスト量あたりの価値�
     <title>オフラインリアルタイムどう書く E25 の問題 - ビッグ7</title>
     <link rel="alternate" href="http://mtsmfm.github.io/2018/07/07/doukaku-e25.html"/>
     <id>http://mtsmfm.github.io/2018/07/07/doukaku-e25.html</id>
-    <published>2018-07-07T07:00:00+00:00</published>
-    <updated>2026-09-02T16:00:48+00:00</updated>
+    <published>2018-07-07T16:00:00+09:00</published>
+    <updated>2026-12-01T12:00:11+00:00</updated>
     <author>
       <name>mtsmfm</name>
     </author>
@@ -374,8 +374,8 @@ E2E テストはうまく動く分には書いたテスト量あたりの価値�
     <title>オフラインリアルタイムどう書く E21 の問題 - ドキドキロシアンルーレット</title>
     <link rel="alternate" href="http://mtsmfm.github.io/2018/02/03/doukaku-e21.html"/>
     <id>http://mtsmfm.github.io/2018/02/03/doukaku-e21.html</id>
-    <published>2018-02-03T07:00:00+00:00</published>
-    <updated>2026-09-02T16:00:48+00:00</updated>
+    <published>2018-02-03T16:00:00+09:00</published>
+    <updated>2026-12-01T12:00:11+00:00</updated>
     <author>
       <name>mtsmfm</name>
     </author>

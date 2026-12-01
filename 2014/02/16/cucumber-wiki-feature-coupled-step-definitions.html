@@ -43,7 +43,7 @@
 3
 4
 5
-</pre></td><td class="rouge-code"><pre><span class="err">前提</span> <span class="o">/</span><span class="err">履歴書があり、説明の編集ページを表示している</span><span class="o">/</span> <span class="k">do</span>
+</pre></td><td class="rouge-code"><pre><span class="n">前提</span> <span class="sr">/履歴書があり、説明の編集ページを表示している/</span> <span class="k">do</span>
   <span class="vi">@employee</span> <span class="o">=</span> <span class="no">Employee</span><span class="p">.</span><span class="nf">create!</span><span class="p">(</span><span class="ss">:name</span> <span class="o">=&gt;</span> <span class="s1">'Sally'</span><span class="p">)</span>
   <span class="vi">@employee</span><span class="p">.</span><span class="nf">create_cv</span>
   <span class="n">visits</span><span class="p">(</span><span class="s2">"/employees/</span><span class="si">#{</span><span class="vi">@employee</span><span class="p">.</span><span class="nf">id</span><span class="si">}</span><span class="s2">/descriptions/new"</span><span class="p">)</span>
